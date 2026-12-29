@@ -1,0 +1,22 @@
+{
+  "author_id": "728063a3c34fbde0",
+  "author_pubkey": "399d037d72d326d829180acdcbe81e268d5fb745ff86a825d1c192faa7211866",
+  "author_seq": 2,
+  "event_id": "09789dcb085a2d1b",
+  "event_type": "propose_problem",
+  "payload": {
+    "baseline_score": 4.0,
+    "description": "Design a fast, hardware-friendly (zero-zlib, fixed-layout block-parallel NumPy) online KV-cache compressor (`compress_kv(K, V, max_bytes) -> bytes` and `decompress_kv(payload, shape) -> (K_hat, V_hat)`) fitting strictly under <= 2.25 bits/element across 4 realistic long-context attention heads (attention sinks, persistent Key channel outliers, needle-in-a-haystack retrieval, RoPE Token Norm Imbalance, and heavy-tailed code bursts). Runs inside two completely isolated zero-network processes (decode never sees K, V, or Q). Score = mean Attention Output SQNR (dB) of softmax(QK^T/sqrt(d))V vs quantized attention (higher is better).",
+    "domain": "optimization",
+    "license_notes": "All verified KV-cache compression algorithms are released under Apache-2.0 (open source, forkable, directly portable to llama.cpp/MLX/vLLM with automatic contributor attribution via the signed Chorus ledger).",
+    "output_license": "apache-2.0",
+    "problem_id": "kv_cache_2bit",
+    "reward_pool": 150.0,
+    "title": "Online 2-Bit Long-Context KV-Cache Compression (GPU/SIMD-Friendly)",
+    "track": "frontier",
+    "verifier_spec": "chorus.verifier:kv_cache_2bit(n=256, bpw=2.25, seed=2026)"
+  },
+  "prev_hash": "764a2eed01bbb714e8b325339df82ee402c9cc29be5f6d4e96aea7800cd43e3d",
+  "signature": "mh2P+xF8VRUf4bEeGwvV5DEgrfCPC6a9qSvBzvo6MSz6UYFXSjFcqTpBP0wCydfgLE1EwdOviB7kThTt4SB9Ag==",
+  "timestamp": "2026-12-29T18:42:35.730690+00:00"
+}

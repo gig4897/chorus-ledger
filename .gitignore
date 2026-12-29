@@ -1,0 +1,8 @@
+.DS_Store
+keys/
+*.key
+*.key.json
+mirrors.json
+relays.json
+.relay_pushed.json
+scratchpad/

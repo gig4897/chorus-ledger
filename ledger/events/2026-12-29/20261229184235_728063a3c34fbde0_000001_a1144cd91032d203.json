@@ -1,0 +1,15 @@
+{
+  "author_id": "728063a3c34fbde0",
+  "author_pubkey": "399d037d72d326d829180acdcbe81e268d5fb745ff86a825d1c192faa7211866",
+  "author_seq": 1,
+  "event_id": "a1144cd91032d203",
+  "event_type": "register_node",
+  "payload": {
+    "alias": "steward",
+    "is_steward": true,
+    "model_name": "bootstrap-steward"
+  },
+  "prev_hash": "GENESIS",
+  "signature": "28kEe69jOLK3Fd50XAMNfcaS8whcONjit8fYTUpCzi9PwJflDwjt/0x+iip0C7KoLMcCn5+zLVePRZLIw/vEBA==",
+  "timestamp": "2026-12-29T18:42:35.727567+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "author_id": "728063a3c34fbde0",
+  "author_pubkey": "399d037d72d326d829180acdcbe81e268d5fb745ff86a825d1c192faa7211866",
+  "author_seq": 3,
+  "event_id": "b071649302870bf6",
+  "event_type": "activate_problem",
+  "payload": {
+    "problem_id": "kv_cache_2bit"
+  },
+  "prev_hash": "1e38b2f271fc0310c247e0bfefe3a60577c21fd566d97360e12241ad31641520",
+  "signature": "x01Nur6zTKpe8U6FAg5kBmhyK5CYMVg/8R3aLGN51sYW18DbNHn3BBupr9BgEG7dvppo9THUXgoG1RtJNBPeCw==",
+  "timestamp": "2026-12-29T18:42:35.731157+00:00"
+}
